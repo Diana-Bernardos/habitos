@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-gradient: radial-gradient(circle at top left, #d6d7f1 0, #ffffff 35%, #f5f5f9 70%, #03192f 100%);
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --text-color: #03192f;
+}
+
+.dark {
+  --bg-gradient: radial-gradient(circle at top left, #03192f 0, #020617 40%, #020617 100%);
+  --glass-bg: rgba(15, 23, 42, 0.92);
+  --glass-border: rgba(148, 163, 184, 0.35);
+  --text-color: #e5e7eb;
+}
+
+body {
+  @apply antialiased;
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-color);
+}
+
+.glass-panel {
+  @apply rounded-card shadow-soft border backdrop-blur-xl;
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+}
+
+.sparkle {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
